@@ -19,6 +19,8 @@
 
 # production
 /build
+/out-upload
+*.zip
 
 # misc
 .DS_Store
